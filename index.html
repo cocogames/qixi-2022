@@ -1,9 +1,11 @@
 <!DOCTYPE html>
-<html>
+<html data-luomor-theme="games">
 	<head>
 		<meta charset="utf-8" />
+			<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>qixi-2022 by Peter</title>
 		<link rel="stylesheet" href="css/game.css" />
+			<link rel="stylesheet" href="css/luomor-subpages.css" />
 	</head>
 	<body>
 		<!--字母下落区域-->
@@ -12,8 +14,8 @@
 		<!--底部黑色的阴影-->
 		<div class="botton_black">
 		<!--暂停开始按钮-->
-		<div class="stop_game" onclick="stop_game();">暂停游戏</div>
-		<div class="start_game" onclick="start_game();">开始游戏</div>
+		<button type="button" class="stop_game" onclick="stop_game();">暂停游戏</button>
+		<button type="button" class="start_game" onclick="start_game();">开始游戏</button>
 		</div>
 		<!--积分器-->
 		<div id="score">00</div>
